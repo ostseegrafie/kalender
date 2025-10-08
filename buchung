@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalender</title>
+</head>
+<body>
+    <div id="zhcal-root" data-id="53bbe2b9227829fdff1fe8208cdc02b7" data-lang="de"></div>
+    <script type="text/javascript" src="https://app.calendarapp.de/loadcal.php"></script>
+</body>
+</html>
